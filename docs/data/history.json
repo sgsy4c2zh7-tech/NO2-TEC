@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-05T08:34:11.114Z",
+  "updatedAt": "2026-12-06T08:20:42.720Z",
   "runs": [
+    {
+      "dayKey": "2026-12-06",
+      "summaryPath": "./archive/2026/2026-12-06/summary.json",
+      "metaPath": "./archive/2026/2026-12-06/meta.json",
+      "csvPath": "./archive/2026/2026-12-06/tec_4day.csv",
+      "forecastStartUtc": "2026-12-05T00:00:00.000Z",
+      "forecastEndUtc": "2026-12-09T00:00:00Z",
+      "source": "noaa",
+      "noaaDayKey": "2026-12-05",
+      "overall": {
+        "minTec": 0,
+        "maxTec": 82.436,
+        "maxTecTimeUtc": "2026-12-05T00:00:00Z",
+        "frameCount": 193,
+        "gridPointCount": 6552
+      }
+    },
     {
       "dayKey": "2026-12-05",
       "summaryPath": "./archive/2026/2026-12-05/summary.json",
